@@ -14,7 +14,7 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
 > "I don't chase the spotlight; I build in silence until the results speak."
 
 ## 🌐 Socials:
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/shi-ve/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -29,7 +29,7 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
 
 <h2 align="left">💻 Tech Stack</h2>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Verilog-00599C?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -39,7 +39,7 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
 
 <h2 align="left">⚙️ Tools & Platforms</h2>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Xilinx_Vivado-FF6600?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
@@ -47,6 +47,6 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
----<p align="center">
+---<p align="left">
   <img src="https://komarev.com/ghpvc/?username=shi-ve&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 </p>
