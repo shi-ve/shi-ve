@@ -26,19 +26,27 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
   </a>
 </p>
 
-## 💻 Tech Stack
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Verilog-00599C?style=for-the-badge&logo=amd&logoColor=white](https://img.shields.io/badge/Verilog-00599C?style=for-the-badge\&logo=amd\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge&logoColor=white](https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" /> \</p>
+<h2 align="left">💻 Tech Stack</h2>
 
-### ⚙️ Tools & Platforms
+<p align="center">
+  <img src="https://img.shields.io/badge/Verilog-00599C?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Xilinx_Vivado-FF6600?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Xilinx_Vivado-FF6600?style=for-the-badge\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</p>
+<h2 align="left">⚙️ Tools & Platforms</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Xilinx_Vivado-FF6600?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
 ---<p align="center">
   <img src="https://komarev.com/ghpvc/?username=shi-ve&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 </p>
