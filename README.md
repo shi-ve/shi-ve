@@ -1,14 +1,44 @@
-# 💫 About Me:
-🔭 **I'm currently working on**  <br>An Automatic Verilog Circuit Testing & Verification Framework and hardware-based VLSI projects.<br>👯 **I'm looking to collaborate on**  <br>RTL Design, Digital Verification, FPGA Development, and Embedded Systems projects.<br>🤝 **I'm looking for help with**  <br>Advanced SystemVerilog, UVM, RTL Verification, and practical VLSI industry workflows.<br>🌱 **I'm currently learning**  <br>SystemVerilog, UVM, Digital VLSI Design, RTL Synthesis, and FPGA Development.<br>💬 **Ask me about**  <br>Verilog HDL, Arduino, Digital Electronics, RTL Design, and FPGA-based projects.<br>⚡ **Fun fact**  <br>I'm fascinated by both semiconductor technology and aeronautics — from designing digital circuits to understanding how aircraft work.
+## 👨‍💻 About Me
 
+Hi, I'm **Shivam Verma**, an Electronics and Communication Engineering student specialization in **VLSI**.
+
+I'm passionate about digital hardware design, RTL development, and hardware verification. I enjoy exploring how digital systems are designed, simulated, tested, and implemented.
+
+- 🔬 Interested in **VLSI Design, RTL Design & Verification**
+- 💻 Working with **Verilog, SystemVerilog, Python, Java, and Embedded C**
+- ⚙️ Exploring **Cadence, Xilinx Vivado, LTspice, and Arduino**
+- 🛠️ Building projects in **Digital Electronics, FPGA Development, and Embedded Systems**
+- 📚 Learning semiconductor technologies and hardware design methodologies
+- 🎯 Aspiring to become a **VLSI Design & Verification Engineer**
+
+> "I don't chase the spotlight; I build in silence until the results speak."
 
 ## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/shi_ve) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shi-ve) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivamv6885@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/shi-ve/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://discord.com/users/shi_ve" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="mailto:shivamv6885@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+## 💻 Tech Stack
 
-### ✍️ Random Quote
-"I don't chase the spotlight; I build in silence until the results speak."
----
-[![](https://komarev.com/ghpvc/?username=shi-ve&icon=0&color=0)](https://visitcount.itsvg.in)
+\<p align="center">   \<img src="[https://img.shields.io/badge/Verilog-00599C?style=for-the-badge&logo=amd&logoColor=white](https://img.shields.io/badge/Verilog-00599C?style=for-the-badge\&logo=amd\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge&logoColor=white](https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" /> \</p>
+
+### ⚙️ Tools & Platforms
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Xilinx_Vivado-FF6600?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Xilinx_Vivado-FF6600?style=for-the-badge\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</p>
+---<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shi-ve&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+</p>
