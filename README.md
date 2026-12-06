@@ -1,12 +1,15 @@
-## Hi, I'm **Shivam**
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=900&size=30&pause=1500&color=94A3B8&vCenter=true&repeat=false&width=550&lines=%F0%9F%91%8B+Hi%2C+I'm+Shivam" alt="Hi, I'm Shivam" />
+</p>
 
+> *"Work with patience, endure with perseverance, and leave the rest to prayer."*
+
+---
 I'm passionate about digital hardware design, RTL development, and hardware verification. I enjoy exploring how digital systems are designed, simulated, tested, and implemented.
-
 - 🔬 Interested in **VLSI Design, RTL Design & Verification**
 - 📚 Learning semiconductor technologies and hardware design methodologies
 - 🎯 Aspiring to become a **VLSI Design & Verification Engineer**
 
-> "I don't chase the spotlight; I build in silence until the results speak."
 
 ## 🌌 Beyond Technology
 
@@ -15,41 +18,38 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
 - 🌠 Curious about black holes, galaxies, and the evolution of the cosmos.
 - ✈️ Passionate about aeronautics and aviation technology.
 
-## 🌐 Socials:
+
+## 🌐 Socials
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/shi-ve/" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://discord.com/users/shi_ve" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="mailto:shivamv6885@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="www.linkedin.com/in/shi-ve"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://discord.com/users/shi_ve"><img src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png" width="34" height="26" alt="Discord" /></a>&nbsp;&nbsp;
+  <a href="mailto:shivamv6885@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="32" height="32" alt="Gmail" /></a>
 </p>
 
 
-<h2 align="left">💻 Tech Stack</h2>
+## 💻 Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Verilog-00599C?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://ui-avatars.com/api/?name=V&background=0F172A&color=10B981&size=72&bold=true&rounded=true&font-size=0.5" width="36" height="36" title="Verilog" alt="Verilog" />&nbsp;&nbsp;
+  <img src="https://ui-avatars.com/api/?name=SV&background=0F172A&color=38BDF8&size=72&bold=true&rounded=true&font-size=0.45" width="36" height="36" title="SystemVerilog" alt="SystemVerilog" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/embeddedc/embeddedc-original.svg" width="36" height="36" title="Embedded C" alt="Embedded C" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" title="Python" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" title="Java" alt="Java" />
 </p>
 
-<h2 align="left">⚙️ Tools & Platforms</h2>
+
+## ⚙️ Tools & Platforms
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Xilinx_Vivado-FF6600?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cadence-CC0000?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://cdn.simpleicons.org/amd/ffffff" width="36" height="36" title="Xilinx Vivado (AMD)" alt="Xilinx Vivado" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="36" height="36" title="Arduino" alt="Arduino" />&nbsp;&nbsp;
+  <img src="https://ui-avatars.com/api/?name=c&background=E31837&color=FFFFFF&size=72&bold=true&rounded=true&font-size=0.55" width="36" height="36" title="Cadence Virtuoso / EDA" alt="Cadence" />&nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/48/sine.png" width="36" height="36" title="LTspice" alt="LTspice" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vmware/0091DA" width="36" height="36" title="VMware Workstation" alt="VMware Workstation" />&nbsp;&nbsp;
+  <img src="https://img.icons8.com/ios-glyphs/48/ffffff/github.png" width="36" height="36" title="GitHub" alt="GitHub" />
 </p>
-
 
 ---<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=shi-ve&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=shi-ve&label=Views&color=161b22&style=flat-square" alt="Views" />
 </p>
