@@ -49,7 +49,6 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
 <p align="left">
   <img src="https://cdn.simpleicons.org/amd/ED1C24" width="36" height="36" title="AMD Vivado" alt="AMD Vivado" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="36" height="36" title="Arduino" alt="Arduino" />&nbsp;&nbsp;
-  <img src="https://ui-avatars.com/api/?name=c&background=E31837&color=FFFFFF&size=72&bold=true&rounded=true&font-size=0.55" width="36" height="36" title="Cadence Virtuoso / EDA" alt="Cadence" />&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/48/sine.png" width="36" height="36" title="LTspice" alt="LTspice" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/vmware/0091DA" width="36" height="36" title="VMware Workstation" alt="VMware Workstation" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/github/181717" width="36" height="36" title="GitHub" alt="GitHub" />
