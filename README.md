@@ -13,6 +13,13 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
 
 > "I don't chase the spotlight; I build in silence until the results speak."
 
+## 🌌 Beyond Technology
+
+- 🔭 Fascinated by astronomy, astrophysics, and the mysteries of the universe.
+- 🚀 Interested in space exploration, aerospace engineering, and future space missions.
+- 🌠 Curious about black holes, galaxies, and the evolution of the cosmos.
+- ✈️ Passionate about aeronautics and aviation technology.
+
 ## 🌐 Socials:
 <p align="left">
   <a href="https://www.linkedin.com/in/shi-ve/" target="_blank">
@@ -46,6 +53,7 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
   <img src="https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
+
 
 ---<p align="left">
   <img src="https://komarev.com/ghpvc/?username=shi-ve&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
