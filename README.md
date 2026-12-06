@@ -1,13 +1,8 @@
-## 👨‍💻 About Me
-
-Hi, I'm **Shivam Verma**, an Electronics and Communication Engineering student specialization in **VLSI**.
+## Hi, I'm **Shivam**
 
 I'm passionate about digital hardware design, RTL development, and hardware verification. I enjoy exploring how digital systems are designed, simulated, tested, and implemented.
 
 - 🔬 Interested in **VLSI Design, RTL Design & Verification**
-- 💻 Working with **Verilog, SystemVerilog, Python, Java, and Embedded C**
-- ⚙️ Exploring **Cadence, Xilinx Vivado, LTspice, and Arduino**
-- 🛠️ Building projects in **Digital Electronics, FPGA Development, and Embedded Systems**
 - 📚 Learning semiconductor technologies and hardware design methodologies
 - 🎯 Aspiring to become a **VLSI Design & Verification Engineer**
 
