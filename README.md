@@ -20,11 +20,16 @@ I'm passionate about digital hardware design, RTL development, and hardware veri
 
 
 ## 🌐 Socials
-
 <p align="left">
-  <a href="www.linkedin.com/in/shi-ve"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://discord.com/users/shi_ve"><img src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png" width="34" height="26" alt="Discord" /></a>&nbsp;&nbsp;
-  <a href="mailto:shivamv6885@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="32" height="32" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/shi-ve" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" title="LinkedIn: shi-ve" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;
+  <a href="https://discord.com/users/shi_ve" target="_blank" title="Discord: shi_ve">
+    <img src="https://cdn.simpleicons.org/discord/5865F2" width="36" height="36" title="Discord: shi_ve" alt="Discord" />
+  </a>&nbsp;&nbsp;
+  <a href="mailto:shivamv6885@gmail.com" title="Email: shivamv6885@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" title="Email: shivamv6885@gmail.com" alt="Gmail" />
+  </a>
 </p>
 
 
